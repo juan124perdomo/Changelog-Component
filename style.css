@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+#registro{
+   
+    justify-content: center;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    border: 3px solid #8a04fe;
+    padding: 20px 40px;
+    margin: 60px auto;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+
+.registro-cambio{
+    padding: 10px;
+    border-left: 4px solid #8a04fe;
+    margin:15px 0;
+    
+}
+.registro-cambio p{
+    margin: 2px 0;
+    color: #6c6b6b;
+}
