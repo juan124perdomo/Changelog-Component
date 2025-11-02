@@ -3,13 +3,16 @@
     padding: 0;
     font-family: Arial, Helvetica, sans-serif;
 }
+div{
+    box-sizing: border-box;
+}
 
 
 #registro{
    
     justify-content: center;
     width: 100%;
-    max-width: 400px;
+    max-width: 500px;
     border-radius: 20px;
     border: 3px solid #8a04fe;
     padding: 20px 40px;
@@ -17,17 +20,42 @@
     display: flex;
     flex-direction: column;
     
+    
 }
+#registro h1{
+    text-align: center;
+    margin: 10px 0;
+}
+.registro_text{
+    text-align: center;
+    margin: 10px 0;
+    padding: 10px 0 10px;
+    color: #6c6b6b;
+}
+
 
 
 
 .registro-cambio{
     padding: 10px;
     border-left: 4px solid #8a04fe;
-    margin:15px 0;
+    margin:5px 0;
     
 }
 .registro-cambio p{
     margin: 2px 0;
     color: #6c6b6b;
+}
+.registro-button{
+    background-color: #8a04fe;
+    border: none;
+    border-radius: 15px;
+    color: #fff;
+    padding: 10px 50px;
+    margin: 10px auto;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+.registro-button:hover{
+    background-color: #9a35f2;
 }
